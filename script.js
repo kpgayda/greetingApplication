@@ -1,3 +1,5 @@
+//Selection of HTML elements
+
 const formButton = document.querySelector(".form_button");
 const exitButton = document.querySelector(".exit_button");
 const submitButton = document.querySelector(".submit_button");
@@ -6,12 +8,15 @@ const confirmation = document.querySelector(".confirmation");
 const firstName = document.querySelector("#first_name");
 const lastName = document.querySelector("#last_name");
 
+//Browser event that makes the form visible when the form button is clicked
 formButton.addEventListener("click", function () {
   form.classList.add("form_visible"); //Manipulating CSS Classes Method
 });
+//Browser event that closes the from when the exit button is clicked
 exitButton.addEventListener("click", function () {
   form.classList.remove("form_visible"); //Manipulating CSS Classes Method
 });
+//Browser event that submits the form and creates a greeting message when the submit button is clicked
 form.addEventListener("submit", function (evt) {
   evt.preventDefault();
   confirmation.classList.add("confirmation_visible");

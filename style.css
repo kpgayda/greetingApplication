@@ -1,20 +1,30 @@
-.button_container{
-    display: flex;
-    justify-content: center;
+.button_container {
+  display: flex;
+  justify-content: center;
 }
 
-.form{
-    visibility: hidden;
+.form_container {
+  display: flex;
+  justify-content: center;
 }
 
-.form_visible{
-    visibility: visible;
+.confirmation_container {
+  display: flex;
+  justify-content: center;
 }
 
-.confirmation{
-    visibility: hidden;
+.form {
+  visibility: hidden;
 }
 
-.confirmation_visible{
-    visibility: visible;
+.form_visible {
+  visibility: visible;
+}
+
+.confirmation {
+  visibility: hidden;
+}
+
+.confirmation_visible {
+  visibility: visible;
 }
